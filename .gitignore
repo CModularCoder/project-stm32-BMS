@@ -1,0 +1,24 @@
+# 编译产物
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+*.map
+# 系统临时文件
+.DS_Store
+Thumbs.db
+# IDE配置
+.cproject
+.project
+.idea/
+.vscode/.cache
+# 日志、调试文件
+*.log
+temp/
+# 硬件工程备份
+*.bak
+# Linux镜像临时文件
+*.img.tmp
